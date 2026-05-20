@@ -1,0 +1,54 @@
+{
+  "rms": 0.437971590926858,
+  "image_size": [
+    1280,
+    720
+  ],
+  "pattern_type": "staggered-circles",
+  "pattern_size": [
+    9,
+    6
+  ],
+  "row_counts": [
+    5,
+    4,
+    5,
+    4,
+    5,
+    4
+  ],
+  "grid_spacing": 0.02,
+  "camera_matrix": [
+    [
+      1349.1396492797026,
+      0.0,
+      715.2062229398109
+    ],
+    [
+      0.0,
+      719.5057594930117,
+      471.0978301486628
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    [
+      -0.5004415483767076,
+      11.90524625825772,
+      0.14201611967868957,
+      0.06283362103879307,
+      -58.79396416618463
+    ]
+  ],
+  "used_images": 20,
+  "processed_frames": 29,
+  "skipped_blurry": 0,
+  "enhance": true,
+  "blur_threshold": 20.0,
+  "input": "GoproCalibration.mp4",
+  "frame_step": 10
+}

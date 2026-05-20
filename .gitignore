@@ -1,0 +1,10 @@
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]
+
+.venv/
+__pycache__/
+*.pyc
